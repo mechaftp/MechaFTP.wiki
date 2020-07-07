@@ -1,5 +1,16 @@
 # Development Process
-To add features to the project: 
+## Getting Started
+
+This project uses Maven wrapper to bootstrap your dependency installs. To get started:
+
+1. Clone the repo.
+    `git clone https://github.com/Evan-Kent/MechaFTP.git`
+2. Change into the repo directory
+    `cd MechaFTP`
+3. Use the Maven wrapper to install dependencies
+    `./mvnw install`
+
+## To add features to the project
 
 1. Pull the current version of the project to obtain the latest changes
    - `git pull origin master`
