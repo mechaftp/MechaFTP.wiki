@@ -5,7 +5,7 @@ This project uses Maven wrapper to bootstrap your dependency installs. To get st
 
 1. Clone the repo.
 
-    `git clone https://github.com/Evan-Kent/MechaFTP.git`
+    `git clone https://github.com/mechaftp/MechaFTP.git`
 
 2. Change into the repo directory
 
