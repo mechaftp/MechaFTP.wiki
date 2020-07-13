@@ -1,0 +1,1 @@
+![](https://github.com/mechaftp/MechaFTP/blob/issue-12/resources/wiki/design.jpg)
